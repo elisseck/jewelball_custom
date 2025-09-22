@@ -4,6 +4,7 @@ body {
   background-repeat: no-repeat!important;
   max-width: 100%;
   width: 100%;
+  overflow-x: hidden!important;
 }
 
 header {
@@ -22,4 +23,11 @@ nav.tabs-wrapper {
   width: 33%;
   padding-left: 31%;
   padding-top: 7%;
+}
+
+@media screen and (max-width: 679px) {
+  .layout-container {
+    width: 100%;
+    padding-left: 0;
+  }
 }
