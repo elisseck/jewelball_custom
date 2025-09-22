@@ -1,0 +1,25 @@
+body {
+  background-image: url("/modules/jewelball_custom/images/login-background.jpg")!important;
+  background-size: cover!important;
+  background-repeat: no-repeat!important;
+  max-width: 100%;
+  width: 100%;
+}
+
+header {
+  display: none!important;
+}
+
+.block-system-breadcrumb {
+  display: none!important;
+}
+
+nav.tabs-wrapper {
+  display: none!important;
+}
+
+.layout-container {
+  width: 33%;
+  padding-left: 31%;
+  padding-top: 7%;
+}

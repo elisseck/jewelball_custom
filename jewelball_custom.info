@@ -1,0 +1,5 @@
+name = Jewelball Custom
+description = Customizations to jewelball login process 
+type = module
+backdrop = 1.x
+
