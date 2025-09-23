@@ -14,9 +14,13 @@ function jewelball_custom_form_alter(&$form, &$form_state, $form_id) {
 }
 
 function jewelball_custom_menu_local_tasks_alter(&$data, $router_item, $root_path) {
-  foreach ($data['tabs'][0]['output'] as $key => $tab) {
-    if ($tab['#link']['page_callback'] == 'user_pass_page') {
-      $data['tabs'][0]['output'][$key]['#link']['title'] = 'Request new password';
+  if (array_key_exists('tabs', $data)) {
+    if (array_key_exists(0, $data['tabs'])) {
+      foreach ($data['tabs'][0]['output'] as $key => $tab) {
+        if ($tab['#link']['page_callback'] == 'user_pass_page') {
+          $data['tabs'][0]['output'][$key]['#link']['title'] = 'Request new password';
+        }
+      }
     }
   }
 }
